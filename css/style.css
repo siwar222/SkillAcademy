@@ -1,0 +1,1909 @@
+
+/* =====================================
+   1. GENERAL
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #1e293b;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* =====================================
+   2. NAVIGATION
+===================================== */
+
+header {
+    background-color: white;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #172554;
+}
+
+.logo span {
+    color: #635bdb;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: #475569;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #635bdb;
+}
+
+.nav-button {
+    background-color: #635bdb;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-button:hover {
+    background-color: #4941bd;
+}
+
+
+/* =====================================
+   3. HERO SECTION
+===================================== */
+
+.hero {
+    max-width: 1200px;
+    margin: auto;
+    padding: 90px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-badge {
+    display: inline-block;
+    background-color: #f0efff;
+    color: #635bdb;
+    padding: 10px 15px;
+    border-radius: 30px;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    color: #172554;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #635bdb;
+}
+
+.hero-content > p {
+    color: #64748b;
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 520px;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn-primary,
+.btn-secondary {
+    display: inline-block;
+    padding: 15px 22px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background-color: #635bdb;
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #4941bd;
+    transform: translateY(-3px);
+}
+
+.btn-secondary {
+    border: 1px solid #dbe2ef;
+    color: #334155;
+}
+
+.btn-secondary:hover {
+    background-color: #f1f5f9;
+}
+
+
+/* =====================================
+   4. HERO INFORMATION
+===================================== */
+
+.hero-info {
+    display: flex;
+    gap: 45px;
+    margin-top: 45px;
+}
+
+.hero-info div {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.hero-info strong {
+    font-size: 25px;
+    color: #172554;
+}
+
+.hero-info small {
+    color: #64748b;
+}
+
+
+/* =====================================
+   5. LEARNING CARD
+===================================== */
+
+.hero-image {
+    flex: 1;
+    min-height: 350px;
+    background: linear-gradient(135deg, #e9e7ff, #dbeafe);
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+}
+
+.learning-card {
+    background-color: white;
+    width: 100%;
+    max-width: 350px;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+}
+
+.learning-icon {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.learning-card h3 {
+    font-size: 22px;
+    margin-bottom: 12px;
+    color: #172554;
+}
+
+.learning-card p {
+    color: #64748b;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.progress-label {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-size: 13px;
+}
+
+.progress-label strong {
+    color: #635bdb;
+}
+
+.progress-bar {
+    height: 9px;
+    background-color: #e2e8f0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    width: 75%;
+    height: 100%;
+    background-color: #635bdb;
+    border-radius: 10px;
+}
+
+
+/* =====================================
+   6. DOMAINS
+===================================== */
+
+.domains {
+    background-color: #f8faff;
+    padding: 80px 20px;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading span {
+    color: #635bdb;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.section-heading h2 {
+    font-size: 32px;
+    color: #172554;
+    margin: 15px 0;
+}
+
+.section-heading p {
+    color: #64748b;
+}
+
+.domain-grid {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.domain-card {
+    background-color: white;
+    padding: 30px 20px;
+    border-radius: 15px;
+    border: 1px solid #edf0f7;
+    transition: 0.3s;
+}
+
+.domain-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.07);
+}
+
+.domain-icon {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.domain-card h3 {
+    color: #172554;
+    margin-bottom: 12px;
+}
+
+.domain-card p {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+/* =====================================
+   7. POPULAR COURSES
+===================================== */
+
+.popular-courses {
+    padding: 80px 20px;
+    max-width: 1250px;
+    margin: auto;
+}
+
+.carousel-container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.course-grid {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    min-width: 0;
+}
+
+.course-card {
+    background-color: white;
+    border: 1px solid #e8eaf2;
+    border-radius: 16px;
+    padding: 25px;
+    transition: 0.3s;
+}
+
+.course-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+.course-icon {
+    width: 65px;
+    height: 65px;
+    background-color: #f0efff;
+    border-radius: 14px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.course-domain {
+    color: #635bdb;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.course-card h3 {
+    color: #172554;
+    font-size: 19px;
+    margin: 12px 0;
+}
+
+.course-card p {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.6;
+    min-height: 65px;
+}
+
+.course-info {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 20px 0;
+    font-size: 12px;
+    color: #64748b;
+}
+
+.course-bottom {
+    border-top: 1px solid #edf0f7;
+    padding-top: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+}
+
+.level-badge {
+    background-color: #f0efff;
+    color: #635bdb;
+    padding: 7px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.course-bottom a {
+    color: #635bdb;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.course-bottom a:hover {
+    text-decoration: underline;
+}
+
+
+/* =====================================
+   8. CAROUSEL BUTTONS
+===================================== */
+
+.carousel-btn {
+    background-color: #635bdb;
+    color: white;
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: 0.3s;
+}
+
+.carousel-btn:hover {
+    background-color: #4941bd;
+}
+
+.view-all {
+    text-align: center;
+    margin-top: 40px;
+}
+
+
+/* =====================================
+   9. FOOTER
+===================================== */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background-color: #172554;
+    color: white;
+    font-size: 14px;
+}
+
+
+/* =====================================
+   10. RESPONSIVE DESIGN
+===================================== */
+
+/* Tablettes */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-content > p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons,
+    .hero-info {
+        justify-content: center;
+    }
+
+    .hero-image {
+        width: 100%;
+    }
+
+    .domain-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .course-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+
+/* Mobiles */
+
+@media (max-width: 600px) {
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .nav-button {
+        display: none;
+    }
+
+    .hero {
+        padding: 55px 20px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero-info {
+        gap: 20px;
+    }
+
+    .hero-info strong {
+        font-size: 20px;
+    }
+
+    .domain-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2 {
+        font-size: 25px;
+    }
+
+    .course-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .carousel-container {
+        gap: 8px;
+    }
+
+    .carousel-btn {
+        width: 32px;
+        height: 32px;
+    }
+
+}
+
+/* =====================================
+   11. CATALOGUE PAGE
+===================================== */
+
+.catalogue-hero {
+    background: linear-gradient(135deg, #f0efff, #e5edff);
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.catalogue-hero span {
+    color: #635bdb;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.catalogue-hero h1 {
+    color: #172554;
+    font-size: 40px;
+    margin: 18px 0;
+}
+
+.catalogue-hero p {
+    color: #64748b;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.catalogue-section {
+    max-width: 1200px;
+    margin: auto;
+    padding: 60px 20px 80px;
+}
+
+
+/* =====================================
+   12. SEARCH AND FILTERS
+===================================== */
+
+.filters-container {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 18px;
+    background-color: #f8faff;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 45px;
+}
+
+.search-box,
+.filter-box {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.search-box label,
+.filter-box label {
+    font-size: 14px;
+    font-weight: bold;
+    color: #172554;
+}
+
+.search-box input,
+.filter-box select {
+    width: 100%;
+    height: 45px;
+    padding: 0 12px;
+    border: 1px solid #dbe2ef;
+    border-radius: 8px;
+    background-color: white;
+    color: #334155;
+    font-size: 14px;
+    outline: none;
+}
+
+.search-box input:focus,
+.filter-box select:focus {
+    border-color: #635bdb;
+    box-shadow: 0 0 0 3px rgba(99, 91, 219, 0.12);
+}
+
+
+/* =====================================
+   13. CATALOGUE RESULTS
+===================================== */
+
+.catalogue-result {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.catalogue-result h2 {
+    color: #172554;
+    font-size: 25px;
+}
+
+.catalogue-result p {
+    color: #635bdb;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+
+/* =====================================
+   14. CATALOGUE CARDS
+===================================== */
+
+.catalogue-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.catalogue-card {
+    background-color: white;
+    border: 1px solid #e8eaf2;
+    border-radius: 16px;
+    padding: 25px;
+    transition: 0.3s;
+}
+
+.catalogue-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+.catalogue-icon {
+    width: 65px;
+    height: 65px;
+    background-color: #f0efff;
+    border-radius: 14px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.catalogue-domain {
+    color: #635bdb;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.catalogue-card h3 {
+    color: #172554;
+    font-size: 19px;
+    margin: 12px 0;
+}
+
+.catalogue-description {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.6;
+    min-height: 65px;
+}
+
+.catalogue-info {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 20px 0;
+    font-size: 12px;
+    color: #64748b;
+}
+
+.catalogue-bottom {
+    border-top: 1px solid #edf0f7;
+    padding-top: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+}
+
+.catalogue-bottom a {
+    color: #635bdb;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.catalogue-bottom a:hover {
+    text-decoration: underline;
+}
+
+
+/* =====================================
+   15. NO RESULTS
+===================================== */
+
+.no-results {
+    text-align: center;
+    color: #64748b;
+    background-color: #f8faff;
+    padding: 35px;
+    border-radius: 12px;
+    margin-top: 25px;
+}
+
+
+/* =====================================
+   16. CATALOGUE RESPONSIVE
+===================================== */
+
+@media (max-width: 900px) {
+
+    .filters-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .catalogue-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .catalogue-hero {
+        padding: 50px 15px;
+    }
+
+    .catalogue-hero h1 {
+        font-size: 30px;
+    }
+
+    .filters-container {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    .catalogue-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .catalogue-result {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}
+
+/* =====================================
+   17. DETAIL PAGE
+===================================== */
+
+.detail-section {
+    max-width: 1100px;
+    margin: auto;
+    padding: 60px 20px 80px;
+}
+
+.detail-header {
+    background: linear-gradient(135deg, #f0efff, #e5edff);
+    padding: 45px;
+    border-radius: 20px;
+    margin-bottom: 35px;
+}
+
+.detail-main h1 {
+    color: #172554;
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+.detail-main > p {
+    color: #64748b;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.detail-domain {
+    color: #635bdb;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.detail-info {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.detail-info span {
+    background-color: white;
+    padding: 9px 15px;
+    border-radius: 20px;
+    color: #475569;
+    font-size: 13px;
+}
+
+.enroll-message {
+    color: #635bdb;
+    font-size: 14px;
+    margin-top: 15px;
+}
+
+.btn-primary:disabled {
+    background-color: #16a34a;
+    cursor: not-allowed;
+    transform: none;
+}
+
+
+/* =====================================
+   DETAIL CONTENT
+===================================== */
+
+.detail-content {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.detail-card {
+    background-color: white;
+    border: 1px solid #e8eaf2;
+    border-radius: 16px;
+    padding: 30px;
+}
+
+.detail-card h2 {
+    color: #172554;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.detail-card > p {
+    color: #64748b;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.detail-card ul {
+    padding-left: 25px;
+}
+
+.detail-card li {
+    color: #475569;
+    line-height: 2;
+}
+
+.module-intro {
+    color: #64748b;
+    margin-bottom: 20px;
+}
+
+
+/* =====================================
+   MODULE ITEMS
+===================================== */
+
+.module-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    border: 1px solid #e8eaf2;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.module-text {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.module-text strong {
+    color: #172554;
+}
+
+.module-text small {
+    color: #64748b;
+}
+
+.module-btn {
+    background-color: #f0efff;
+    color: #635bdb;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+    flex-shrink: 0;
+}
+
+.module-btn:hover {
+    background-color: #dedbff;
+}
+
+.module-btn.completed {
+    background-color: #dcfce7;
+    color: #15803d;
+}
+
+
+/* =====================================
+   PROGRESS CARD
+===================================== */
+
+.progress-card .progress-label {
+    margin-bottom: 12px;
+}
+
+.progress-card .progress-bar {
+    height: 12px;
+    margin-bottom: 15px;
+}
+
+.progress-card > p {
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.progress-card .btn-primary {
+    margin-top: 10px;
+}
+
+
+/* =====================================
+   DETAIL RESPONSIVE
+===================================== */
+
+@media (max-width: 600px) {
+
+    .detail-section {
+        padding: 35px 15px;
+    }
+
+    .detail-header {
+        padding: 25px;
+    }
+
+    .detail-main h1 {
+        font-size: 28px;
+    }
+
+    .detail-card {
+        padding: 20px;
+    }
+
+    .module-item {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+}
+
+/* =====================================
+   18. QUIZ PAGE
+===================================== */
+
+.quiz-section {
+    max-width: 1000px;
+    margin: auto;
+    padding: 60px 20px 80px;
+}
+
+.quiz-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.quiz-heading span {
+    color: #635bdb;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.quiz-heading h1 {
+    color: #172554;
+    font-size: 38px;
+    margin: 18px 0;
+}
+
+.quiz-heading p {
+    color: #64748b;
+    line-height: 1.7;
+}
+
+.quiz-container {
+    background-color: white;
+    border: 1px solid #e8eaf2;
+    border-radius: 18px;
+    padding: 35px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+}
+
+
+/* =====================================
+   QUIZ INFORMATION
+===================================== */
+
+.quiz-course-info {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 20px;
+    color: #635bdb;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.quiz-progress-bar {
+    height: 9px;
+    background-color: #e2e8f0;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 35px;
+}
+
+#quizProgressFill {
+    height: 100%;
+    width: 20%;
+    background-color: #635bdb;
+    border-radius: 10px;
+    transition: width 0.3s;
+}
+
+
+/* =====================================
+   QUESTIONS
+===================================== */
+
+#questionText {
+    color: #172554;
+    font-size: 23px;
+    line-height: 1.5;
+    margin-bottom: 25px;
+}
+
+#answersContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.answer-option {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 18px;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+    color: #334155;
+}
+
+.answer-option:hover {
+    border-color: #635bdb;
+    background-color: #f8f7ff;
+}
+
+.answer-option.selected {
+    border-color: #635bdb;
+    background-color: #f0efff;
+    color: #4941bd;
+    font-weight: bold;
+}
+
+.answer-option input {
+    accent-color: #635bdb;
+    width: 17px;
+    height: 17px;
+}
+
+
+/* =====================================
+   QUIZ NAVIGATION
+===================================== */
+
+.quiz-navigation {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.quiz-secondary-btn {
+    padding: 13px 20px;
+    border: 1px solid #dbe2ef;
+    border-radius: 8px;
+    background-color: white;
+    color: #334155;
+    cursor: pointer;
+}
+
+.quiz-secondary-btn:hover {
+    background-color: #f1f5f9;
+}
+
+.quiz-secondary-btn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.quiz-navigation button:disabled {
+    opacity: 0.5;
+}
+
+
+/* =====================================
+   RESULTS
+===================================== */
+
+.result-section {
+    margin-top: 20px;
+}
+
+.result-card {
+    background-color: white;
+    border: 1px solid #e8eaf2;
+    border-radius: 18px;
+    padding: 35px;
+    text-align: center;
+}
+
+.result-icon {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.result-card h2 {
+    color: #172554;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.result-card > p {
+    color: #64748b;
+    margin: 12px 0;
+}
+
+.score-circle {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    border: 8px solid #635bdb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 30px auto;
+    background-color: #f0efff;
+}
+
+.score-circle strong {
+    color: #635bdb;
+    font-size: 28px;
+}
+
+#scoreMessage {
+    color: #172554;
+    margin: 20px 0;
+}
+
+#correctionContainer {
+    text-align: left;
+    margin-top: 40px;
+}
+
+#correctionContainer > h3 {
+    color: #172554;
+    margin-bottom: 20px;
+}
+
+.correction-item {
+    padding: 20px;
+    border: 1px solid #e8eaf2;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.correction-item strong {
+    color: #172554;
+    line-height: 1.6;
+}
+
+.correction-item p {
+    color: #64748b;
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+.correction-item small {
+    display: block;
+    color: #64748b;
+    line-height: 1.6;
+    margin-top: 10px;
+}
+
+.correct-answer {
+    color: #15803d !important;
+    font-weight: bold;
+}
+
+.wrong-answer {
+    color: #dc2626 !important;
+    font-weight: bold;
+}
+
+.result-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.result-buttons button,
+.result-buttons a {
+    cursor: pointer;
+}
+
+
+/* =====================================
+   QUIZ RESPONSIVE
+===================================== */
+
+@media (max-width: 600px) {
+
+    .quiz-section {
+        padding: 40px 15px;
+    }
+
+    .quiz-heading h1 {
+        font-size: 29px;
+    }
+
+    .quiz-container,
+    .result-card {
+        padding: 20px;
+    }
+
+    #questionText {
+        font-size: 19px;
+    }
+
+    .answer-option {
+        padding: 14px;
+    }
+
+    .quiz-navigation {
+        flex-wrap: wrap;
+    }
+
+    .quiz-navigation button {
+        flex: 1;
+    }
+
+    .result-buttons {
+        flex-direction: column;
+    }
+
+}
+
+/* =====================================
+   MON APPRENTISSAGE
+===================================== */
+
+.learning-section {
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 0 25px;
+}
+
+.learning-header {
+    margin-bottom: 35px;
+}
+
+.learning-header h1 {
+    color: #172554;
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+.learning-header p {
+    color: #64748b;
+    font-size: 16px;
+}
+
+
+/* =====================================
+   STATISTIQUES
+===================================== */
+
+.learning-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 35px;
+}
+
+.stat-card {
+    background: white;
+    padding: 25px;
+    border: 1px solid #e8eaf2;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+.stat-card h3 {
+    color: #64748b;
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.stat-card strong {
+    color: #635bdb;
+    font-size: 30px;
+}
+
+
+/* =====================================
+   OBJECTIF PERSONNEL
+===================================== */
+
+.learning-goal {
+    background: white;
+    padding: 28px;
+    border-radius: 16px;
+    border: 1px solid #e8eaf2;
+    margin-bottom: 40px;
+}
+
+.learning-goal h2 {
+    color: #172554;
+    margin-bottom: 12px;
+}
+
+.learning-goal p {
+    color: #64748b;
+    margin-bottom: 15px;
+}
+
+.goal-controls {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.goal-controls input {
+    width: 100px;
+    padding: 11px;
+    border: 1px solid #dbe2ef;
+    border-radius: 8px;
+}
+
+.goal-controls button {
+    padding: 11px 20px;
+    background: #635bdb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.goal-controls button:hover {
+    background: #5148c7;
+}
+
+.goal-progress-bar {
+    height: 10px;
+    background: #e8eaf2;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.goal-progress-fill {
+    height: 100%;
+    width: 0;
+    background: #635bdb;
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}
+
+
+/* =====================================
+   LISTE DES FORMATIONS
+===================================== */
+
+.learning-list {
+    margin-top: 35px;
+}
+
+.learning-list h2 {
+    color: #172554;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+
+/* =====================================
+   FILTRES
+===================================== */
+
+.learning-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.filter-btn {
+    padding: 10px 20px;
+    border: 1px solid #dbe2ef;
+    border-radius: 25px;
+    background: white;
+    color: #475569;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: #635bdb;
+    color: white;
+    border-color: #635bdb;
+}
+
+
+/* =====================================
+   CARTES FORMATIONS
+===================================== */
+
+#learningCourses {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.learning-card {
+    background: white;
+    border: 1px solid #e8eaf2;
+    border-radius: 16px;
+    padding: 25px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.04);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.learning-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.learning-card-icon {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.learning-domain {
+    display: inline-block;
+    color: #635bdb;
+    background: #f0efff;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+.learning-card h3 {
+    color: #172554;
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.learning-card > p {
+    color: #64748b;
+    line-height: 1.6;
+    min-height: 50px;
+    margin-bottom: 18px;
+}
+
+.learning-info {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    color: #64748b;
+    font-size: 13px;
+    margin-bottom: 22px;
+}
+
+
+/* =====================================
+   PROGRESSION
+===================================== */
+
+.learning-progress {
+    margin-bottom: 22px;
+}
+
+.learning-progress .progress-label {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    color: #475569;
+    font-size: 14px;
+}
+
+.learning-progress .progress-label strong {
+    color: #635bdb;
+}
+
+.learning-progress .progress-bar {
+    height: 9px;
+    background: #e8eaf2;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.learning-progress .progress-fill {
+    height: 100%;
+    background: #635bdb;
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}
+
+.learning-progress small {
+    display: block;
+    color: #64748b;
+    margin-top: 10px;
+}
+
+
+/* =====================================
+   BOUTON CONTINUER
+===================================== */
+
+.learning-card .btn-primary {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    padding: 12px;
+    background: #635bdb;
+    color: white;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.learning-card .btn-primary:hover {
+    background: #5148c7;
+}
+
+
+/* =====================================
+   AUCUNE FORMATION
+===================================== */
+
+.empty-learning {
+    grid-column: 1 / -1;
+    text-align: center;
+    background: white;
+    padding: 50px 25px;
+    border-radius: 16px;
+    border: 1px solid #e8eaf2;
+}
+
+.empty-learning h3 {
+    color: #172554;
+    margin-bottom: 12px;
+}
+
+.empty-learning p {
+    color: #64748b;
+    margin-bottom: 20px;
+}
+
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 900px) {
+
+    .learning-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #learningCourses {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .learning-section {
+        padding: 0 15px;
+    }
+
+    .learning-header h1 {
+        font-size: 27px;
+    }
+
+    .learning-stats {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+
+    .stat-card {
+        padding: 18px;
+    }
+
+    #learningCourses {
+        grid-template-columns: 1fr;
+    }
+
+    .goal-controls {
+        flex-wrap: wrap;
+    }
+
+}
+
+
+/* =====================================
+   OBJECTIF PERSONNEL - CORRECTION
+===================================== */
+
+.goal-form {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+#goalInput {
+    width: 120px;
+    padding: 11px 14px;
+    border: 1px solid #dbe2ef;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+#goalInput:focus {
+    border-color: #635bdb;
+}
+
+#saveGoalBtn {
+    padding: 11px 22px;
+    border: none;
+    border-radius: 8px;
+    background: #635bdb;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#saveGoalBtn:hover {
+    background: #5148c7;
+}
+
+#goalMessage {
+    color: #15803d;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.goal-progress {
+    width: 100%;
+    height: 10px;
+    background: #e8eaf2;
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 15px 0;
+}
+
+#goalProgressFill {
+    height: 100%;
+    width: 0;
+    background: #635bdb;
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}
+
+#goalProgressText {
+    color: #64748b;
+    font-size: 14px;
+}
+
+
+/* =====================================
+   MES FORMATIONS
+===================================== */
+
+.my-courses {
+    margin-top: 45px;
+}
+
+.my-courses h2,
+.learning-results h2 {
+    color: #172554;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+
+/* =====================================
+   RESULTATS DES QUIZ
+===================================== */
+
+.learning-results {
+    margin-top: 45px;
+    margin-bottom: 50px;
+}
+
+#quizResults {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+@media (max-width: 600px) {
+
+    .goal-form {
+        flex-wrap: wrap;
+    }
+
+    #quizResults {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* =====================================
+   RESULTATS DES QUIZ
+===================================== */
+
+#quizResults {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.quiz-result-card {
+    background: white;
+    border: 1px solid #e8eaf2;
+    border-radius: 16px;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+.quiz-result-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.quiz-result-header h3 {
+    color: #172554;
+    font-size: 17px;
+}
+
+.quiz-success,
+.quiz-warning {
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.quiz-success {
+    color: #15803d;
+    background: #dcfce7;
+}
+
+.quiz-warning {
+    color: #b45309;
+    background: #fef3c7;
+}
+
+.quiz-result-score {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.quiz-result-score strong {
+    color: #635bdb;
+    font-size: 25px;
+}
+
+.quiz-result-score span {
+    color: #64748b;
+    font-size: 13px;
+}
+
+.quiz-result-progress {
+    height: 9px;
+    background: #e8eaf2;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.quiz-result-progress div {
+    height: 100%;
+    background: #635bdb;
+    border-radius: 20px;
+}
+
+.quiz-result-date {
+    color: #64748b;
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+@media (max-width: 600px) {
+
+    #quizResults {
+        grid-template-columns: 1fr;
+    }
+
+}

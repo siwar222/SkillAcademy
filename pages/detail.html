@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SkillAcademy - Détail de formation</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+        <nav class="navbar">
+
+            <a href="../index.html" class="logo">
+                Skill<span>Academy</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="../index.html">Accueil</a></li>
+                <li><a href="formations.html">Formations</a></li>
+                <li><a href="detail.html" class="active">Détail</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+                <li><a href="apprentissage.html">Mon apprentissage</a></li>
+            </ul>
+
+            <a href="formations.html" class="nav-button">Explorer</a>
+
+        </nav>
+    </header>
+
+
+    <main class="detail-section">
+
+        <!-- INFORMATIONS DE LA FORMATION -->
+        <section class="detail-header">
+
+            <div class="detail-main">
+
+                <span id="courseDomain" class="detail-domain">
+                    Informatique
+                </span>
+
+                <h1 id="courseTitle">Titre de la formation</h1>
+
+                <p id="courseDescription">
+                    Description de la formation.
+                </p>
+
+                <div class="detail-info">
+                    <span id="courseLevel">Débutant</span>
+                    <span id="courseDuration">10 heures</span>
+                    <span id="courseModules">5 modules</span>
+                </div>
+
+                <button id="enrollBtn" class="btn-primary">
+                    S'inscrire à cette formation
+                </button>
+
+                <p id="enrollMessage" class="enroll-message"></p>
+
+            </div>
+
+        </section>
+
+
+        <!-- OBJECTIFS -->
+        <section class="detail-content">
+
+            <div class="detail-card">
+
+                <h2>🎯 Objectifs de la formation</h2>
+
+                <ul id="objectivesList">
+                    <li>Acquérir de nouvelles compétences.</li>
+                    <li>Comprendre les notions essentielles.</li>
+                    <li>Mettre en pratique les connaissances.</li>
+                </ul>
+
+            </div>
+
+
+            <!-- PROGRAMME -->
+            <div class="detail-card">
+
+                <h2>📚 Programme de la formation</h2>
+
+                <p class="module-intro">
+                    Consultez les modules et marquez ceux que vous avez terminés.
+                </p>
+
+                <div id="modulesList"></div>
+
+            </div>
+
+
+            <!-- RESSOURCES -->
+            <div class="detail-card">
+
+                <h2>📖 Ressources pédagogiques</h2>
+
+                <p>
+                    Utilisez ces ressources textuelles pour approfondir
+                    vos connaissances.
+                </p>
+
+                <ul id="resourcesList">
+                    <li>Relire les notions principales de chaque module.</li>
+                    <li>Prendre des notes pendant l'apprentissage.</li>
+                    <li>Réaliser des exercices pratiques.</li>
+                </ul>
+
+            </div>
+
+
+            <!-- PROGRESSION -->
+            <div class="detail-card progress-card">
+
+                <h2>📊 Votre progression</h2>
+
+                <div class="progress-label">
+                    <span>Progression de la formation</span>
+                    <strong id="progressPercent">0%</strong>
+                </div>
+
+                <div class="progress-bar">
+                    <div id="detailProgressFill" class="progress-fill"></div>
+                </div>
+
+                <p id="completedCount">
+                    0 module terminé
+                </p>
+
+                <a id="quizLink" href="quiz.html" class="btn-primary">
+                    Passer le quiz →
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>© 2026 SkillAcademy - Tous droits réservés.</p>
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="../js/courses.js"></script>
+    <script src="../js/detail.js"></script>
+
+</body>
+</html>

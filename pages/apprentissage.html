@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon apprentissage | SkillAcademy</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="../index.html" class="logo">SkillAcademy</a>
+
+            <ul class="nav-links">
+                <li><a href="../index.html">Accueil</a></li>
+                <li><a href="formations.html">Formations</a></li>
+                <li><a href="apprentissage.html" class="active">Mon apprentissage</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="learning-section">
+
+        <!-- Titre -->
+        <section class="learning-header">
+            <h1>Mon apprentissage</h1>
+            <p>Suivez votre progression et consultez vos résultats.</p>
+        </section>
+
+        <!-- Statistiques -->
+        <section class="learning-stats">
+
+            <div class="stat-card">
+                <h3>Formations commencées</h3>
+                <p id="startedCount">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Formations terminées</h3>
+                <p id="completedCount">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Quiz réalisés</h3>
+                <p id="quizCount">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Meilleur score</h3>
+                <p id="bestScore">0%</p>
+            </div>
+
+        </section>
+
+        <!-- Objectif personnel -->
+        <section class="learning-goal">
+            <h2>Mon objectif personnel</h2>
+
+            <p>Combien de formations souhaitez-vous terminer ?</p>
+
+            <div class="goal-form">
+                <input
+                    type="number"
+                    id="goalInput"
+                    min="1"
+                    value="3"
+                    placeholder="Nombre de formations"
+                >
+
+                <button id="saveGoalBtn">Enregistrer</button>
+            </div>
+
+            <p id="goalMessage"></p>
+
+            <div class="goal-progress">
+                <div id="goalProgressFill"></div>
+            </div>
+
+            <p id="goalProgressText">0 / 3 formations terminées</p>
+        </section>
+
+        <!-- Liste des formations -->
+        <section class="my-courses">
+
+            <h2>Mes formations</h2>
+
+            <!-- Filtres -->
+            <div class="learning-filters">
+                <button class="filter-btn active" data-filter="all">
+                    Toutes
+                </button>
+
+                <button class="filter-btn" data-filter="in-progress">
+                    En cours
+                </button>
+
+                <button class="filter-btn" data-filter="completed">
+                    Terminées
+                </button>
+
+                <button class="filter-btn" data-filter="not-started">
+                    Non commencées
+                </button>
+            </div>
+
+            <!-- Formations générées en JavaScript -->
+            <div id="learningCourses" class="learning-courses">
+                <!-- Les formations seront affichées ici -->
+            </div>
+
+        </section>
+
+        <!-- Résultats des quiz -->
+        <section class="learning-results">
+
+            <h2>Mes résultats aux quiz</h2>
+
+            <div id="quizResults">
+                <!-- Les résultats seront affichés ici -->
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Pied de page -->
+    <footer>
+        <p>&copy; 2026 SkillAcademy - Tous droits réservés.</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="../js/courses.js"></script>
+    <script src="../js/apprentissage.js"></script>
+
+</body>
+</html>

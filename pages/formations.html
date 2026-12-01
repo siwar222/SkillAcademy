@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SkillAcademy - Formations</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+        <nav class="navbar">
+
+            <a href="../index.html" class="logo">
+                Skill<span>Academy</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="../index.html">Accueil</a></li>
+                <li><a href="formations.html" class="active">Formations</a></li>
+                <li><a href="detail.html">Détail</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+                <li><a href="apprentissage.html">Mon apprentissage</a></li>
+            </ul>
+
+            <a href="formations.html" class="nav-button">
+                Commencer
+            </a>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- TITRE DE LA PAGE -->
+        <section class="catalogue-hero">
+
+            <span>NOTRE CATALOGUE</span>
+
+            <h1>Explorez nos formations</h1>
+
+            <p>
+                Découvrez nos formations, développez vos compétences
+                et avancez vers vos objectifs.
+            </p>
+
+        </section>
+
+
+        <!-- RECHERCHE ET FILTRES -->
+        <section class="catalogue-section">
+
+            <div class="filters-container">
+
+                <!-- Recherche -->
+                <div class="search-box">
+
+                    <label for="searchInput">Rechercher une formation</label>
+
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="Exemple : JavaScript..."
+                    >
+
+                </div>
+
+
+                <!-- Filtre domaine -->
+                <div class="filter-box">
+
+                    <label for="domainFilter">Domaine</label>
+
+                    <select id="domainFilter">
+
+                        <option value="all">Tous les domaines</option>
+                        <option value="Informatique">Informatique</option>
+                        <option value="Business">Business</option>
+                        <option value="Design">Design</option>
+                        <option value="Langues">Langues</option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- Filtre niveau -->
+                <div class="filter-box">
+
+                    <label for="levelFilter">Niveau</label>
+
+                    <select id="levelFilter">
+
+                        <option value="all">Tous les niveaux</option>
+                        <option value="Débutant">Débutant</option>
+                        <option value="Intermédiaire">Intermédiaire</option>
+                        <option value="Avancé">Avancé</option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- Tri durée -->
+                <div class="filter-box">
+
+                    <label for="sortFilter">Trier par durée</label>
+
+                    <select id="sortFilter">
+
+                        <option value="default">Par défaut</option>
+                        <option value="asc">Durée croissante</option>
+                        <option value="desc">Durée décroissante</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <!-- Résultat de recherche -->
+            <div class="catalogue-result">
+
+                <h2>Nos formations disponibles</h2>
+
+                <p id="resultCount">12 formations disponibles</p>
+
+            </div>
+
+
+            <!-- Cartes des formations -->
+            <div class="catalogue-grid" id="catalogueCourses">
+
+                <!-- Les formations seront ajoutées par JavaScript -->
+
+            </div>
+
+
+            <!-- Message si aucun résultat -->
+            <p id="noResults" class="no-results" hidden>
+                Aucune formation ne correspond à votre recherche.
+            </p>
+
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 SkillAcademy - Tous droits réservés.</p>
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="../js/courses.js"></script>
+    <script src="../js/catalogue.js"></script>
+
+</body>
+</html>
